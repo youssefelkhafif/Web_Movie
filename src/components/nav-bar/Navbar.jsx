@@ -2,7 +2,7 @@ import { images } from "../../constant";
 import { Link } from "react-router-dom";
 import { CiSearch } from "react-icons/ci";
 
-import { UserMovies } from "../../moviescontext/moviescontext";
+import { UserMovies } from "../../moviescontext/Moviescontext";
 import { useContext } from "react";
 import { useState } from "react";
 
