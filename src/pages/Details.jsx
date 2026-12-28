@@ -1,6 +1,6 @@
 import { Link, useParams } from "react-router-dom";
 import Navbar from "../components/nav-bar/Navbar";
-import { UserMovies } from "../moviescontext/moviescontext";
+import { UserMovies } from "../moviescontext/Moviescontext";
 import { useContext } from "react";
 
 
