@@ -1,3 +1,4 @@
+
 import { Route, Routes } from 'react-router-dom';
 
 import Home from './pages/Home';
@@ -5,16 +6,9 @@ import Pagenotfound from './Error/Pagenotfound';
 import Details from './pages/Details';
 import Movies from './pages/Movies';
 
-
-import { UserProvider } from './moviescontext/moviescontext';
-
-
-
-
+import { UserProvider } from './moviescontext/Moviescontext';
 
 function App() {
-
-
   return (
     <>
       <UserProvider>
@@ -22,14 +16,11 @@ function App() {
           <Route path="/" element={<Home />} />
           <Route path="/details/:id" element={<Details />} />
           <Route path="/Movies/" element={<Movies />} />
-          <Route path="/*" element={<Pagenotfound />} />
+          <Route path="*" element={<Pagenotfound />} />
         </Routes>
       </UserProvider>
-
-
-
     </>
-  )
+  );
 }
 
 export default App;
